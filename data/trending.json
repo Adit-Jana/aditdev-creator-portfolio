@@ -1,94 +1,94 @@
 {
- "updated": "2026-11-28T09:02Z",
- "since": "2026-11-21",
+ "updated": "2026-11-29T08:57Z",
+ "since": "2026-11-22",
  "all": [
   {
    "name": "trustno1-coder/VIctory-NVIDIA",
    "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
    "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings m",
-   "stars": 4617,
+   "stars": 7601,
    "language": "Rust",
-   "created": "2026-11-25"
-  },
-  {
-   "name": "nexu-io/opengame",
-   "url": "https://github.com/nexu-io/opengame",
-   "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studi",
-   "stars": 2539,
-   "language": "TypeScript",
    "created": "2026-11-25"
   },
   {
    "name": "alesha-pro/llm.asm",
    "url": "https://github.com/alesha-pro/llm.asm",
    "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, ",
-   "stars": 2405,
+   "stars": 3266,
    "language": "Assembly",
    "created": "2026-11-25"
   },
   {
-   "name": "os6/nospeaker",
-   "url": "https://github.com/os6/nospeaker",
-   "description": "make your macbook's trackpad talk using its haptic motor",
-   "stars": 2000,
-   "language": "Swift",
-   "created": "2026-11-22"
+   "name": "nexu-io/opengame",
+   "url": "https://github.com/nexu-io/opengame",
+   "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studi",
+   "stars": 3143,
+   "language": "TypeScript",
+   "created": "2026-11-25"
   },
   {
    "name": "Reukix/Reloc",
    "url": "https://github.com/Reukix/Reloc",
    "description": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
-   "stars": 1969,
+   "stars": 2890,
    "language": "Swift",
    "created": "2026-11-25"
-  },
-  {
-   "name": "Avaneesh-Inamdar/Stream-Tube-Desktop",
-   "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
-   "description": "Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in",
-   "stars": 1696,
-   "language": "Rust",
-   "created": "2026-11-22"
-  },
-  {
-   "name": "deterministic-machines/deslop-please",
-   "url": "https://github.com/deterministic-machines/deslop-please",
-   "description": "Bring (back) sanity to your code",
-   "stars": 1377,
-   "language": "Rust",
-   "created": "2026-11-22"
   },
   {
    "name": "DeadInternetStudios/100x-engineer-skill",
    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
    "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-   "stars": 1221,
+   "stars": 1987,
    "language": "JavaScript",
    "created": "2026-11-23"
+  },
+  {
+   "name": "gary23w/f-ck_data_brokers",
+   "url": "https://github.com/gary23w/f-ck_data_brokers",
+   "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+   "stars": 1498,
+   "language": "Python",
+   "created": "2026-11-26"
+  },
+  {
+   "name": "zortos293/XSEmu",
+   "url": "https://github.com/zortos293/XSEmu",
+   "description": "Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.",
+   "stars": 1215,
+   "language": "Rust",
+   "created": "2026-11-23"
+  },
+  {
+   "name": "lsernau/grh-lean",
+   "url": "https://github.com/lsernau/grh-lean",
+   "description": "A short Lean 4 proof of the Generalized Riemann Hypothesis",
+   "stars": 1164,
+   "language": "Lean",
+   "created": "2026-11-25"
   }
  ],
  "ai": [
   {
-   "name": "nexu-io/opengame",
-   "url": "https://github.com/nexu-io/opengame",
-   "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studi",
-   "stars": 2539,
-   "language": "TypeScript",
-   "created": "2026-11-25"
-  },
-  {
    "name": "alesha-pro/llm.asm",
    "url": "https://github.com/alesha-pro/llm.asm",
    "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, ",
-   "stars": 2405,
+   "stars": 3266,
    "language": "Assembly",
+   "created": "2026-11-25"
+  },
+  {
+   "name": "nexu-io/opengame",
+   "url": "https://github.com/nexu-io/opengame",
+   "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studi",
+   "stars": 3143,
+   "language": "TypeScript",
    "created": "2026-11-25"
   },
   {
    "name": "gary23w/f-ck_data_brokers",
    "url": "https://github.com/gary23w/f-ck_data_brokers",
-   "description": "fck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-   "stars": 959,
+   "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+   "stars": 1498,
    "language": "Python",
    "created": "2026-11-26"
   },
@@ -96,7 +96,7 @@
    "name": "Moh4696/inkworks-skill",
    "url": "https://github.com/Moh4696/inkworks-skill",
    "description": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
-   "stars": 551,
+   "stars": 590,
    "language": "JavaScript",
    "created": "2026-11-25"
   },
@@ -104,33 +104,33 @@
    "name": "EL4CTEO/shrink-anything",
    "url": "https://github.com/EL4CTEO/shrink-anything",
    "description": "Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase, and keep each cut only if your own tests still pass.",
-   "stars": 408,
+   "stars": 430,
    "language": "Rust",
    "created": "2026-11-23"
   },
   {
-   "name": "matheusmongarde/garimpo",
-   "url": "https://github.com/matheusmongarde/garimpo",
-   "description": "Prospecção open source do Google Maps ao Pix: acha negócios no Maps, gera um site-prévia com o nome de cada um, conversa no WhatsApp e cobra por Pix, Mercado Pago ou Stripe. Pagou,",
-   "stars": 239,
-   "language": "TypeScript",
+   "name": "agentnativeinc/v2",
+   "url": "https://github.com/agentnativeinc/v2",
+   "description": "Version control for video projects made with coding agents",
+   "stars": 406,
+   "language": "Go",
+   "created": "2026-11-23"
+  },
+  {
+   "name": "Root0ne/gguf-radar",
+   "url": "https://github.com/Root0ne/gguf-radar",
+   "description": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
+   "stars": 314,
+   "language": "Python",
+   "created": "2026-11-27"
+  },
+  {
+   "name": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+   "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+   "description": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+   "stars": 265,
+   "language": "Python",
    "created": "2026-11-24"
-  },
-  {
-   "name": "animede/h3-creator-studio",
-   "url": "https://github.com/animede/h3-creator-studio",
-   "description": "Local AI creator studio for video, images, music, music videos and short videos — MiniMax-H3 / H3-Image, ACE-Step, AivisSpeech, with VRAM and RAM management for 8–96GB GPUs",
-   "stars": 231,
-   "language": "Python",
-   "created": "2026-11-22"
-  },
-  {
-   "name": "AI-FanGe/A-MicroRobot-that-can-Rollerskate",
-   "url": "https://github.com/AI-FanGe/A-MicroRobot-that-can-Rollerskate",
-   "description": "A small desktop robot with LLM-based interactions and reinforcement learning capabilities that you can train to act as you want. And it can remember you！",
-   "stars": 225,
-   "language": "Python",
-   "created": "2026-11-25"
   }
  ]
 }
