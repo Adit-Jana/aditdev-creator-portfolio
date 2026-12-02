@@ -1,120 +1,136 @@
 {
- "updated": "2026-12-01T17:39Z",
- "since": "2026-11-24",
+ "updated": "2026-12-02T22:56Z",
+ "since": "2026-11-25",
  "all": [
-  {
-   "name": "trustno1-coder/VIctory-NVIDIA",
-   "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-   "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings m",
-   "stars": 11392,
-   "language": "Rust",
-   "created": "2026-11-25"
-  },
-  {
-   "name": "alesha-pro/llm.asm",
-   "url": "https://github.com/alesha-pro/llm.asm",
-   "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, ",
-   "stars": 4509,
-   "language": "Assembly",
-   "created": "2026-11-25"
-  },
-  {
-   "name": "nexu-io/opengame",
-   "url": "https://github.com/nexu-io/opengame",
-   "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-gam",
-   "stars": 4475,
-   "language": "TypeScript",
-   "created": "2026-11-25"
-  },
-  {
-   "name": "Reukix/Reloc",
-   "url": "https://github.com/Reukix/Reloc",
-   "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-   "stars": 4450,
-   "language": "Swift",
-   "created": "2026-11-25"
-  },
   {
    "name": "gary23w/f-ck_data_brokers",
    "url": "https://github.com/gary23w/f-ck_data_brokers",
    "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-   "stars": 3499,
+   "stars": 4071,
    "language": "Python",
    "created": "2026-11-26"
   },
   {
    "name": "readmet3xt-lab/foxhound",
    "url": "https://github.com/readmet3xt-lab/foxhound",
-   "description": "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on the Series X profile, fewer stalls. Bring your own copy of th",
-   "stars": 2533,
+   "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, au",
+   "stars": 3243,
    "language": "Rust",
    "created": "2026-11-26"
-  }
- ],
- "ai": [
-  {
-   "name": "alesha-pro/llm.asm",
-   "url": "https://github.com/alesha-pro/llm.asm",
-   "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, ",
-   "stars": 4509,
-   "language": "Assembly",
-   "created": "2026-11-25"
   },
   {
-   "name": "nexu-io/opengame",
-   "url": "https://github.com/nexu-io/opengame",
-   "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-gam",
-   "stars": 4475,
-   "language": "TypeScript",
-   "created": "2026-11-25"
-  },
-  {
-   "name": "gary23w/f-ck_data_brokers",
-   "url": "https://github.com/gary23w/f-ck_data_brokers",
-   "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-   "stars": 3499,
-   "language": "Python",
-   "created": "2026-11-26"
-  },
-  {
-   "name": "Moh4696/inkworks-skill",
-   "url": "https://github.com/Moh4696/inkworks-skill",
-   "description": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
-   "stars": 739,
-   "language": "JavaScript",
-   "created": "2026-11-25"
-  },
-  {
-   "name": "Root0ne/gguf-radar",
-   "url": "https://github.com/Root0ne/gguf-radar",
-   "description": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
-   "stars": 573,
-   "language": "Python",
+   "name": "gokayfem/glsl-studies",
+   "url": "https://github.com/gokayfem/glsl-studies",
+   "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rende",
+   "stars": 1120,
+   "language": "GLSL",
    "created": "2026-11-27"
   },
   {
-   "name": "mays69426/oobabooga-webui",
-   "url": "https://github.com/mays69426/oobabooga-webui",
-   "description": "Oobabooga Webui, Oobabooga Webui Windows, Oobabooga Webui, Oobabooga",
-   "stars": 499,
-   "language": "Python",
+   "name": "eikkapine/jaxe",
+   "url": "https://github.com/eikkapine/jaxe",
+   "description": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
+   "stars": 1011,
+   "language": "Rust",
+   "created": "2026-11-27"
+  },
+  {
+   "name": "dazacode/vilauncher",
+   "url": "https://github.com/dazacode/vilauncher",
+   "description": "VILauncher: install, update and play community game projects. You bring your own game build.",
+   "stars": 923,
+   "language": "Rust",
+   "created": "2026-11-27"
+  },
+  {
+   "name": "antfu/img-auto-parallax",
+   "url": "https://github.com/antfu/img-auto-parallax",
+   "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+   "stars": 749,
+   "language": "TypeScript",
    "created": "2026-11-30"
   },
   {
    "name": "sherwinvishesh/clara",
    "url": "https://github.com/sherwinvishesh/clara",
    "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
-   "stars": 489,
+   "stars": 744,
    "language": "TypeScript",
    "created": "2026-11-26"
+  },
+  {
+   "name": "oatraven/pro-tools-audio-x64",
+   "url": "https://github.com/oatraven/pro-tools-audio-x64",
+   "description": "Pro Tools Audio, Pro Tools Audio Windows, Pro Tools Audio, Pro Tools",
+   "stars": 647,
+   "language": "Python",
+   "created": "2026-11-30"
+  }
+ ],
+ "ai": [
+  {
+   "name": "gary23w/f-ck_data_brokers",
+   "url": "https://github.com/gary23w/f-ck_data_brokers",
+   "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+   "stars": 4071,
+   "language": "Python",
+   "created": "2026-11-26"
+  },
+  {
+   "name": "sherwinvishesh/clara",
+   "url": "https://github.com/sherwinvishesh/clara",
+   "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+   "stars": 744,
+   "language": "TypeScript",
+   "created": "2026-11-26"
+  },
+  {
+   "name": "Root0ne/gguf-radar",
+   "url": "https://github.com/Root0ne/gguf-radar",
+   "description": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
+   "stars": 622,
+   "language": "Python",
+   "created": "2026-11-27"
+  },
+  {
+   "name": "finiteloop/truss",
+   "url": "https://github.com/finiteloop/truss",
+   "description": "Truss is a programming language designed for agent-written software",
+   "stars": 563,
+   "language": "Rust",
+   "created": "2026-11-30"
   },
   {
    "name": "firecrawl/yoji",
    "url": "https://github.com/firecrawl/yoji",
    "description": "yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters.",
-   "stars": 389,
+   "stars": 495,
    "language": "TypeScript",
    "created": "2026-11-27"
+  },
+  {
+   "name": "wrong-nebula/forma",
+   "url": "https://github.com/wrong-nebula/forma",
+   "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+   "stars": 481,
+   "language": "Rust",
+   "created": "2026-12-02"
+  },
+  {
+   "name": "NebuSec/ArtexPot",
+   "url": "https://github.com/NebuSec/ArtexPot",
+   "description": "Honeypots that hack the hacking agent back",
+   "stars": 428,
+   "language": "Python",
+   "created": "2026-11-30"
+  },
+  {
+   "name": "itsthecsguy/ratchet",
+   "url": "https://github.com/itsthecsguy/ratchet",
+   "description": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
+   "stars": 372,
+   "language": "Rust",
+   "created": "2026-11-28"
   }
  ]
 }
