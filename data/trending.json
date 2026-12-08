@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T10:05Z",
- "since": "2026-11-30",
+ "updated": "2026-12-08T11:59Z",
+ "since": "2026-12-01",
  "all": [
   {
-   "name": "wrong-nebula/forma",
-   "url": "https://github.com/wrong-nebula/forma",
+   "name": "wrong-nebula/sculta",
+   "url": "https://github.com/wrong-nebula/sculta",
    "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-   "stars": 11934,
+   "stars": 13397,
    "language": "Rust",
    "created": "2026-12-02"
   },
@@ -14,7 +14,7 @@
    "name": "larpcity/larp",
    "url": "https://github.com/larpcity/larp",
    "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-   "stars": 7263,
+   "stars": 10596,
    "language": "HLSL",
    "created": "2026-12-05"
   },
@@ -22,115 +22,115 @@
    "name": "mxhm11cr/WSM",
    "url": "https://github.com/mxhm11cr/WSM",
    "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-   "stars": 4718,
+   "stars": 5468,
    "language": "C++",
    "created": "2026-12-02"
   },
   {
-   "name": "openai/mcpfs",
-   "url": "https://github.com/openai/mcpfs",
-   "description": "MCP Filesystem Tools",
-   "stars": 2767,
-   "language": "Rust",
-   "created": "2026-12-01"
+   "name": "HKUDS/Game-Anything",
+   "url": "https://github.com/HKUDS/Game-Anything",
+   "description": "Game-Anything: Play Games. Learn Anything",
+   "stars": 3196,
+   "language": "JavaScript",
+   "created": "2026-12-06"
   },
   {
    "name": "luka0x12/Lyra",
    "url": "https://github.com/luka0x12/Lyra",
    "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-   "stars": 1760,
+   "stars": 1851,
    "language": "Python",
    "created": "2026-12-02"
-  },
-  {
-   "name": "HKUDS/Game-Anything",
-   "url": "https://github.com/HKUDS/Game-Anything",
-   "description": "Game-Anything: Play Games. Learn Anything",
-   "stars": 1457,
-   "language": "JavaScript",
-   "created": "2026-12-06"
-  },
-  {
-   "name": "seeARMS/keystone",
-   "url": "https://github.com/seeARMS/keystone",
-   "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
-   "stars": 1235,
-   "language": "Python",
-   "created": "2026-12-01"
   },
   {
    "name": "xikhar/pixelcore",
    "url": "https://github.com/xikhar/pixelcore",
    "description": "An Agent Skill for making pixel art games and animations",
-   "stars": 1197,
+   "stars": 1741,
    "language": "JavaScript",
    "created": "2026-12-04"
+  },
+  {
+   "name": "google-deepmind/formal-papers",
+   "url": "https://github.com/google-deepmind/formal-papers",
+   "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+   "stars": 1357,
+   "language": "Lean",
+   "created": "2026-12-04"
+  },
+  {
+   "name": "atomsprout/vphone-windows",
+   "url": "https://github.com/atomsprout/vphone-windows",
+   "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+   "stars": 1168,
+   "language": "PowerShell",
+   "created": "2026-12-06"
   }
  ],
  "ai": [
   {
-   "name": "wrong-nebula/forma",
-   "url": "https://github.com/wrong-nebula/forma",
+   "name": "wrong-nebula/sculta",
+   "url": "https://github.com/wrong-nebula/sculta",
    "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-   "stars": 11934,
+   "stars": 13397,
    "language": "Rust",
    "created": "2026-12-02"
-  },
-  {
-   "name": "openai/mcpfs",
-   "url": "https://github.com/openai/mcpfs",
-   "description": "MCP Filesystem Tools",
-   "stars": 2767,
-   "language": "Rust",
-   "created": "2026-12-01"
   },
   {
    "name": "HKUDS/Game-Anything",
    "url": "https://github.com/HKUDS/Game-Anything",
    "description": "Game-Anything: Play Games. Learn Anything",
-   "stars": 1457,
+   "stars": 3196,
    "language": "JavaScript",
    "created": "2026-12-06"
-  },
-  {
-   "name": "seeARMS/keystone",
-   "url": "https://github.com/seeARMS/keystone",
-   "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
-   "stars": 1235,
-   "language": "Python",
-   "created": "2026-12-01"
   },
   {
    "name": "xikhar/pixelcore",
    "url": "https://github.com/xikhar/pixelcore",
    "description": "An Agent Skill for making pixel art games and animations",
-   "stars": 1197,
+   "stars": 1741,
    "language": "JavaScript",
    "created": "2026-12-04"
+  },
+  {
+   "name": "EL4CTEO/rust-blender-mcp",
+   "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+   "description": "Blender MCP, in Rust. 20x faster tool calls.",
+   "stars": 894,
+   "language": "Rust",
+   "created": "2026-12-03"
   },
   {
    "name": "DimitriFourny/vibeOS",
    "url": "https://github.com/DimitriFourny/vibeOS",
    "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
-   "stars": 811,
+   "stars": 887,
    "language": "Rust",
    "created": "2026-12-04"
+  },
+  {
+   "name": "sai2fast/zword",
+   "url": "https://github.com/sai2fast/zword",
+   "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+   "stars": 815,
+   "language": "Rust",
+   "created": "2026-12-07"
+  },
+  {
+   "name": "QwinkleTee/fastsh",
+   "url": "https://github.com/QwinkleTee/fastsh",
+   "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+   "stars": 497,
+   "language": "Rust",
+   "created": "2026-12-06"
   },
   {
    "name": "matheusmongarde/zapflow",
    "url": "https://github.com/matheusmongarde/zapflow",
    "description": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
-   "stars": 410,
+   "stars": 440,
    "language": "JavaScript",
    "created": "2026-12-02"
-  },
-  {
-   "name": "sidharthrajaram/walle",
-   "url": "https://github.com/sidharthrajaram/walle",
-   "description": "Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill, and menu bar extension.",
-   "stars": 378,
-   "language": "Swift",
-   "created": "2026-12-01"
   }
  ]
 }
