@@ -1,20 +1,28 @@
 {
- "updated": "2026-12-10T15:34Z",
- "since": "2026-12-03",
+ "updated": "2026-12-11T16:42Z",
+ "since": "2026-12-04",
  "all": [
   {
    "name": "larpcity/larp",
    "url": "https://github.com/larpcity/larp",
-   "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-   "stars": 15306,
+   "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
+   "stars": 15976,
    "language": "HLSL",
    "created": "2026-12-05"
+  },
+  {
+   "name": "tiann/iDroid",
+   "url": "https://github.com/tiann/iDroid",
+   "description": "Open an app. You're in iOS.",
+   "stars": 7407,
+   "language": "C++",
+   "created": "2026-12-09"
   },
   {
    "name": "HKUDS/Game-Anything",
    "url": "https://github.com/HKUDS/Game-Anything",
    "description": "Game-Anything: Play Games. Learn Anything",
-   "stars": 5653,
+   "stars": 6163,
    "language": "JavaScript",
    "created": "2026-12-06"
   },
@@ -22,48 +30,40 @@
    "name": "RitOnchain/awesome-claude-trading",
    "url": "https://github.com/RitOnchain/awesome-claude-trading",
    "description": "Curated list of awesome Claude trading resources.",
-   "stars": 4147,
+   "stars": 4319,
    "language": "Python",
    "created": "2026-12-08"
   },
   {
-   "name": "tiann/iDroid",
-   "url": "https://github.com/tiann/iDroid",
-   "description": "Open an app. You're in iOS.",
-   "stars": 3975,
-   "language": "C++",
-   "created": "2026-12-09"
-  },
-  {
-   "name": "xikhar/pixelcore",
-   "url": "https://github.com/xikhar/pixelcore",
-   "description": "An Agent Skill for making pixel art games and animations",
-   "stars": 2367,
-   "language": "JavaScript",
-   "created": "2026-12-04"
+   "name": "51bodila/all-uncensored-ai",
+   "url": "https://github.com/51bodila/all-uncensored-ai",
+   "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+   "stars": 4192,
+   "language": "Python",
+   "created": "2026-12-10"
   },
   {
    "name": "51bodila/quant-trading-math",
    "url": "https://github.com/51bodila/quant-trading-math",
    "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-   "stars": 2322,
+   "stars": 3316,
    "language": "Python",
    "created": "2026-12-09"
   },
   {
-   "name": "sai2fast/zword",
-   "url": "https://github.com/sai2fast/zword",
-   "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-   "stars": 2036,
-   "language": "Rust",
-   "created": "2026-12-07"
+   "name": "Covex-Code/covex-neuron",
+   "url": "https://github.com/Covex-Code/covex-neuron",
+   "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+   "stars": 3295,
+   "language": "Python",
+   "created": "2026-12-05"
   },
   {
-   "name": "QwinkleTee/fastsh",
-   "url": "https://github.com/QwinkleTee/fastsh",
-   "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
-   "stars": 1813,
-   "language": "Rust",
+   "name": "skuza-oss/vodka",
+   "url": "https://github.com/skuza-oss/vodka",
+   "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+   "stars": 2872,
+   "language": "HLSL",
    "created": "2026-12-06"
   }
  ],
@@ -72,7 +72,7 @@
    "name": "HKUDS/Game-Anything",
    "url": "https://github.com/HKUDS/Game-Anything",
    "description": "Game-Anything: Play Games. Learn Anything",
-   "stars": 5653,
+   "stars": 6163,
    "language": "JavaScript",
    "created": "2026-12-06"
   },
@@ -80,23 +80,39 @@
    "name": "RitOnchain/awesome-claude-trading",
    "url": "https://github.com/RitOnchain/awesome-claude-trading",
    "description": "Curated list of awesome Claude trading resources.",
-   "stars": 4147,
+   "stars": 4319,
    "language": "Python",
    "created": "2026-12-08"
   },
   {
-   "name": "xikhar/pixelcore",
-   "url": "https://github.com/xikhar/pixelcore",
-   "description": "An Agent Skill for making pixel art games and animations",
-   "stars": 2367,
-   "language": "JavaScript",
-   "created": "2026-12-04"
+   "name": "51bodila/all-uncensored-ai",
+   "url": "https://github.com/51bodila/all-uncensored-ai",
+   "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+   "stars": 4193,
+   "language": "Python",
+   "created": "2026-12-10"
+  },
+  {
+   "name": "Covex-Code/covex-neuron",
+   "url": "https://github.com/Covex-Code/covex-neuron",
+   "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+   "stars": 3295,
+   "language": "Python",
+   "created": "2026-12-05"
+  },
+  {
+   "name": "Misakago/langcore-live2d-studio",
+   "url": "https://github.com/Misakago/langcore-live2d-studio",
+   "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+   "stars": 2518,
+   "language": "TypeScript",
+   "created": "2026-12-09"
   },
   {
    "name": "sai2fast/zword",
    "url": "https://github.com/sai2fast/zword",
    "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-   "stars": 2036,
+   "stars": 2466,
    "language": "Rust",
    "created": "2026-12-07"
   },
@@ -104,33 +120,17 @@
    "name": "QwinkleTee/fastsh",
    "url": "https://github.com/QwinkleTee/fastsh",
    "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
-   "stars": 1813,
+   "stars": 1966,
    "language": "Rust",
    "created": "2026-12-06"
   },
   {
-   "name": "Misakago/langcore-live2d-studio",
-   "url": "https://github.com/Misakago/langcore-live2d-studio",
-   "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-   "stars": 1318,
-   "language": "TypeScript",
-   "created": "2026-12-09"
-  },
-  {
-   "name": "DimitriFourny/vibeOS",
-   "url": "https://github.com/DimitriFourny/vibeOS",
-   "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
-   "stars": 989,
-   "language": "Rust",
-   "created": "2026-12-04"
-  },
-  {
-   "name": "aporiafox/AI-Xue",
-   "url": "https://github.com/aporiafox/AI-Xue",
-   "description": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC B",
-   "stars": 806,
-   "language": "Typst",
-   "created": "2026-12-04"
+   "name": "RitOnchain/awesome-free-ai-apis",
+   "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+   "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+   "stars": 1589,
+   "language": "Python",
+   "created": "2026-12-10"
   }
  ]
 }
