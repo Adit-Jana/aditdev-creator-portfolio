@@ -1,20 +1,12 @@
 {
- "updated": "2026-12-11T16:42Z",
- "since": "2026-12-04",
+ "updated": "2026-12-12T15:44Z",
+ "since": "2026-12-05",
  "all": [
-  {
-   "name": "larpcity/larp",
-   "url": "https://github.com/larpcity/larp",
-   "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
-   "stars": 15976,
-   "language": "HLSL",
-   "created": "2026-12-05"
-  },
   {
    "name": "tiann/iDroid",
    "url": "https://github.com/tiann/iDroid",
    "description": "Open an app. You're in iOS.",
-   "stars": 7407,
+   "stars": 9591,
    "language": "C++",
    "created": "2026-12-09"
   },
@@ -22,49 +14,57 @@
    "name": "HKUDS/Game-Anything",
    "url": "https://github.com/HKUDS/Game-Anything",
    "description": "Game-Anything: Play Games. Learn Anything",
-   "stars": 6163,
+   "stars": 6425,
    "language": "JavaScript",
+   "created": "2026-12-06"
+  },
+  {
+   "name": "51bodila/all-uncensored-ai",
+   "url": "https://github.com/51bodila/all-uncensored-ai",
+   "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+   "stars": 5546,
+   "language": "Python",
+   "created": "2026-12-10"
+  },
+  {
+   "name": "skuza-oss/vodka",
+   "url": "https://github.com/skuza-oss/vodka",
+   "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+   "stars": 4904,
+   "language": "HLSL",
    "created": "2026-12-06"
   },
   {
    "name": "RitOnchain/awesome-claude-trading",
    "url": "https://github.com/RitOnchain/awesome-claude-trading",
    "description": "Curated list of awesome Claude trading resources.",
-   "stars": 4319,
+   "stars": 4401,
    "language": "Python",
    "created": "2026-12-08"
-  },
-  {
-   "name": "51bodila/all-uncensored-ai",
-   "url": "https://github.com/51bodila/all-uncensored-ai",
-   "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-   "stars": 4192,
-   "language": "Python",
-   "created": "2026-12-10"
   },
   {
    "name": "51bodila/quant-trading-math",
    "url": "https://github.com/51bodila/quant-trading-math",
    "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-   "stars": 3316,
+   "stars": 3619,
    "language": "Python",
    "created": "2026-12-09"
   },
   {
-   "name": "Covex-Code/covex-neuron",
-   "url": "https://github.com/Covex-Code/covex-neuron",
-   "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
-   "stars": 3295,
-   "language": "Python",
-   "created": "2026-12-05"
+   "name": "Misakago/langcore-live2d-studio",
+   "url": "https://github.com/Misakago/langcore-live2d-studio",
+   "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+   "stars": 2839,
+   "language": "TypeScript",
+   "created": "2026-12-09"
   },
   {
-   "name": "skuza-oss/vodka",
-   "url": "https://github.com/skuza-oss/vodka",
-   "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-   "stars": 2872,
-   "language": "HLSL",
-   "created": "2026-12-06"
+   "name": "anshpay/simbox",
+   "url": "https://github.com/anshpay/simbox",
+   "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+   "stars": 2682,
+   "language": "Python",
+   "created": "2026-12-08"
   }
  ],
  "ai": [
@@ -72,39 +72,31 @@
    "name": "HKUDS/Game-Anything",
    "url": "https://github.com/HKUDS/Game-Anything",
    "description": "Game-Anything: Play Games. Learn Anything",
-   "stars": 6163,
+   "stars": 6425,
    "language": "JavaScript",
    "created": "2026-12-06"
-  },
-  {
-   "name": "RitOnchain/awesome-claude-trading",
-   "url": "https://github.com/RitOnchain/awesome-claude-trading",
-   "description": "Curated list of awesome Claude trading resources.",
-   "stars": 4319,
-   "language": "Python",
-   "created": "2026-12-08"
   },
   {
    "name": "51bodila/all-uncensored-ai",
    "url": "https://github.com/51bodila/all-uncensored-ai",
    "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-   "stars": 4193,
+   "stars": 5546,
    "language": "Python",
    "created": "2026-12-10"
   },
   {
-   "name": "Covex-Code/covex-neuron",
-   "url": "https://github.com/Covex-Code/covex-neuron",
-   "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
-   "stars": 3295,
+   "name": "RitOnchain/awesome-claude-trading",
+   "url": "https://github.com/RitOnchain/awesome-claude-trading",
+   "description": "Curated list of awesome Claude trading resources.",
+   "stars": 4401,
    "language": "Python",
-   "created": "2026-12-05"
+   "created": "2026-12-08"
   },
   {
    "name": "Misakago/langcore-live2d-studio",
    "url": "https://github.com/Misakago/langcore-live2d-studio",
    "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-   "stars": 2518,
+   "stars": 2839,
    "language": "TypeScript",
    "created": "2026-12-09"
   },
@@ -112,25 +104,33 @@
    "name": "sai2fast/zword",
    "url": "https://github.com/sai2fast/zword",
    "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-   "stars": 2466,
+   "stars": 2633,
    "language": "Rust",
    "created": "2026-12-07"
-  },
-  {
-   "name": "QwinkleTee/fastsh",
-   "url": "https://github.com/QwinkleTee/fastsh",
-   "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
-   "stars": 1966,
-   "language": "Rust",
-   "created": "2026-12-06"
   },
   {
    "name": "RitOnchain/awesome-free-ai-apis",
    "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
    "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-   "stars": 1589,
+   "stars": 2450,
    "language": "Python",
    "created": "2026-12-10"
+  },
+  {
+   "name": "QwinkleTee/fastsh",
+   "url": "https://github.com/QwinkleTee/fastsh",
+   "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+   "stars": 2032,
+   "language": "Rust",
+   "created": "2026-12-06"
+  },
+  {
+   "name": "erkamyaman/sleepytoken",
+   "url": "https://github.com/erkamyaman/sleepytoken",
+   "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+   "stars": 1025,
+   "language": "Rust",
+   "created": "2026-12-08"
   }
  ]
 }
