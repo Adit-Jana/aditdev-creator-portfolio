@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-14T15:56Z",
- "since": "2026-12-07",
+ "updated": "2026-12-15T20:33Z",
+ "since": "2026-12-08",
  "all": [
   {
    "name": "tiann/iDroid",
    "url": "https://github.com/tiann/iDroid",
    "description": "Open an app. You're in iOS.",
-   "stars": 12693,
+   "stars": 13882,
    "language": "C++",
    "created": "2026-12-09"
   },
@@ -14,39 +14,31 @@
    "name": "51bodila/all-uncensored-ai",
    "url": "https://github.com/51bodila/all-uncensored-ai",
    "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-   "stars": 6574,
+   "stars": 6974,
    "language": "Python",
    "created": "2026-12-10"
   },
   {
-   "name": "RitOnchain/awesome-claude-trading",
-   "url": "https://github.com/RitOnchain/awesome-claude-trading",
-   "description": "Curated list of awesome Claude trading resources.",
-   "stars": 4554,
+   "name": "walidboulanouar/freefall",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "stars": 5438,
    "language": "Python",
-   "created": "2026-12-08"
+   "created": "2026-12-15"
   },
   {
    "name": "51bodila/quant-trading-math",
    "url": "https://github.com/51bodila/quant-trading-math",
    "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-   "stars": 3877,
+   "stars": 3978,
    "language": "Python",
    "created": "2026-12-09"
-  },
-  {
-   "name": "anshpay/simbox",
-   "url": "https://github.com/anshpay/simbox",
-   "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
-   "stars": 3300,
-   "language": "Python",
-   "created": "2026-12-08"
   },
   {
    "name": "RitOnchain/awesome-free-ai-apis",
    "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
    "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-   "stars": 2811,
+   "stars": 2937,
    "language": "Python",
    "created": "2026-12-10"
   },
@@ -54,15 +46,23 @@
    "name": "ACE-Music/ACE-Music-V1-Flash",
    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
    "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-   "stars": 2312,
+   "stars": 2663,
    "language": "Python",
+   "created": "2026-12-11"
+  },
+  {
+   "name": "petergpt/cpp-3d-styles",
+   "url": "https://github.com/petergpt/cpp-3d-styles",
+   "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+   "stars": 1938,
+   "language": "C++",
    "created": "2026-12-11"
   },
   {
    "name": "anomalyco/tear",
    "url": "https://github.com/anomalyco/tear",
    "description": "Deterministic simulation and model-based testing. Verify your code.",
-   "stars": 1775,
+   "stars": 1885,
    "language": "TypeScript",
    "created": "2026-12-10"
   }
@@ -72,55 +72,31 @@
    "name": "51bodila/all-uncensored-ai",
    "url": "https://github.com/51bodila/all-uncensored-ai",
    "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-   "stars": 6574,
+   "stars": 6974,
    "language": "Python",
    "created": "2026-12-10"
   },
   {
-   "name": "RitOnchain/awesome-claude-trading",
-   "url": "https://github.com/RitOnchain/awesome-claude-trading",
-   "description": "Curated list of awesome Claude trading resources.",
-   "stars": 4554,
+   "name": "walidboulanouar/freefall",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "stars": 5439,
    "language": "Python",
-   "created": "2026-12-08"
+   "created": "2026-12-15"
   },
   {
    "name": "RitOnchain/awesome-free-ai-apis",
    "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
    "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-   "stars": 2811,
+   "stars": 2937,
    "language": "Python",
    "created": "2026-12-10"
-  },
-  {
-   "name": "erkamyaman/sleepytoken",
-   "url": "https://github.com/erkamyaman/sleepytoken",
-   "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-   "stars": 1466,
-   "language": "Rust",
-   "created": "2026-12-08"
-  },
-  {
-   "name": "maobao-ai/banana3-25d-parallax",
-   "url": "https://github.com/maobao-ai/banana3-25d-parallax",
-   "description": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity A",
-   "stars": 1135,
-   "language": "Python",
-   "created": "2026-12-09"
-  },
-  {
-   "name": "mikutyan4/P-Accept",
-   "url": "https://github.com/mikutyan4/P-Accept",
-   "description": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, loc",
-   "stars": 1056,
-   "language": "Python",
-   "created": "2026-12-08"
   },
   {
    "name": "51bodila/awesome-chatgpt-trading",
    "url": "https://github.com/51bodila/awesome-chatgpt-trading",
    "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain.",
-   "stars": 1036,
+   "stars": 1113,
    "language": "Python",
    "created": "2026-12-11"
   },
@@ -128,9 +104,33 @@
    "name": "ShintoKosei/Opusetta",
    "url": "https://github.com/ShintoKosei/Opusetta",
    "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
-   "stars": 876,
+   "stars": 981,
    "language": "Kotlin",
    "created": "2026-12-11"
+  },
+  {
+   "name": "Jaksenc/icon-design",
+   "url": "https://github.com/Jaksenc/icon-design",
+   "description": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
+   "stars": 871,
+   "language": "Python",
+   "created": "2026-12-09"
+  },
+  {
+   "name": "future-agi/omega",
+   "url": "https://github.com/future-agi/omega",
+   "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+   "stars": 843,
+   "language": "TypeScript",
+   "created": "2026-12-10"
+  },
+  {
+   "name": "cayden970207/nb3-pixel-character-craft",
+   "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+   "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless",
+   "stars": 810,
+   "language": "Python",
+   "created": "2026-12-13"
   }
  ]
 }
