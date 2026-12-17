@@ -1,36 +1,28 @@
 {
- "updated": "2026-12-16T12:38Z",
- "since": "2026-12-09",
+ "updated": "2026-12-17T07:28Z",
+ "since": "2026-12-10",
  "all": [
   {
    "name": "walidboulanouar/freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-   "stars": 13494,
+   "stars": 21257,
    "language": "Python",
    "created": "2026-12-15"
   },
   {
-   "name": "51bodila/all-uncensored-ai",
-   "url": "https://github.com/51bodila/all-uncensored-ai",
-   "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-   "stars": 7082,
-   "language": "Python",
-   "created": "2026-12-10"
-  },
-  {
-   "name": "RitOnchain/awesome-free-ai-apis",
-   "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-   "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-   "stars": 3021,
-   "language": "Python",
-   "created": "2026-12-10"
+   "name": "saadkamal/opensky",
+   "url": "https://github.com/saadkamal/opensky",
+   "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and W",
+   "stars": 3616,
+   "language": "JavaScript",
+   "created": "2026-12-14"
   },
   {
    "name": "ACE-Music/ACE-Music-V1-Flash",
    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
    "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-   "stars": 2837,
+   "stars": 3486,
    "language": "Python",
    "created": "2026-12-11"
   },
@@ -38,33 +30,41 @@
    "name": "petergpt/cpp-3d-styles",
    "url": "https://github.com/petergpt/cpp-3d-styles",
    "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-   "stars": 2053,
+   "stars": 2133,
    "language": "C++",
    "created": "2026-12-11"
   },
   {
-   "name": "anomalyco/tear",
-   "url": "https://github.com/anomalyco/tear",
-   "description": "Deterministic simulation and model-based testing. Verify your code.",
-   "stars": 1931,
-   "language": "TypeScript",
-   "created": "2026-12-10"
-  },
-  {
-   "name": "saadkamal/opensky",
-   "url": "https://github.com/saadkamal/opensky",
-   "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and W",
-   "stars": 1642,
-   "language": "JavaScript",
-   "created": "2026-12-14"
+   "name": "lymvista/DeskDive",
+   "url": "https://github.com/lymvista/DeskDive",
+   "description": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+   "stars": 1538,
+   "language": "Rust",
+   "created": "2026-12-15"
   },
   {
    "name": "51bodila/awesome-chatgpt-trading",
    "url": "https://github.com/51bodila/awesome-chatgpt-trading",
    "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain.",
-   "stars": 1141,
+   "stars": 1153,
    "language": "Python",
    "created": "2026-12-11"
+  },
+  {
+   "name": "ShintoKosei/Opusetta",
+   "url": "https://github.com/ShintoKosei/Opusetta",
+   "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
+   "stars": 1038,
+   "language": "Kotlin",
+   "created": "2026-12-11"
+  },
+  {
+   "name": "azakhary/humanoit",
+   "url": "https://github.com/azakhary/humanoit",
+   "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+   "stars": 1026,
+   "language": "JavaScript",
+   "created": "2026-12-15"
   }
  ],
  "ai": [
@@ -72,47 +72,31 @@
    "name": "walidboulanouar/freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-   "stars": 13494,
+   "stars": 21258,
    "language": "Python",
    "created": "2026-12-15"
   },
   {
-   "name": "51bodila/all-uncensored-ai",
-   "url": "https://github.com/51bodila/all-uncensored-ai",
-   "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-   "stars": 7082,
-   "language": "Python",
-   "created": "2026-12-10"
-  },
-  {
-   "name": "RitOnchain/awesome-free-ai-apis",
-   "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-   "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-   "stars": 3021,
-   "language": "Python",
-   "created": "2026-12-10"
+   "name": "lymvista/DeskDive",
+   "url": "https://github.com/lymvista/DeskDive",
+   "description": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+   "stars": 1538,
+   "language": "Rust",
+   "created": "2026-12-15"
   },
   {
    "name": "51bodila/awesome-chatgpt-trading",
    "url": "https://github.com/51bodila/awesome-chatgpt-trading",
    "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain.",
-   "stars": 1141,
+   "stars": 1153,
    "language": "Python",
    "created": "2026-12-11"
-  },
-  {
-   "name": "future-agi/omega",
-   "url": "https://github.com/future-agi/omega",
-   "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-   "stars": 1096,
-   "language": "TypeScript",
-   "created": "2026-12-10"
   },
   {
    "name": "ShintoKosei/Opusetta",
    "url": "https://github.com/ShintoKosei/Opusetta",
    "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
-   "stars": 1014,
+   "stars": 1038,
    "language": "Kotlin",
    "created": "2026-12-11"
   },
@@ -120,7 +104,7 @@
    "name": "cayden970207/nb3-pixel-character-craft",
    "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
    "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless",
-   "stars": 884,
+   "stars": 983,
    "language": "Python",
    "created": "2026-12-13"
   },
@@ -128,9 +112,25 @@
    "name": "xsser/agx",
    "url": "https://github.com/xsser/agx",
    "description": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
-   "stars": 681,
+   "stars": 712,
    "language": "Python",
    "created": "2026-12-12"
+  },
+  {
+   "name": "nexu-io/opentv",
+   "url": "https://github.com/nexu-io/opentv",
+   "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, ",
+   "stars": 687,
+   "language": "TypeScript",
+   "created": "2026-12-14"
+  },
+  {
+   "name": "Intelfy-Co/virality-skills",
+   "url": "https://github.com/Intelfy-Co/virality-skills",
+   "description": "Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do.",
+   "stars": 582,
+   "language": "Python",
+   "created": "2026-12-11"
   }
  ]
 }
