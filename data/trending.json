@@ -1,28 +1,20 @@
 {
- "updated": "2026-12-20T06:45Z",
- "since": "2026-12-13",
+ "updated": "2026-12-21T07:30Z",
+ "since": "2026-12-14",
  "all": [
   {
    "name": "walidboulanouar/freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-   "stars": 34429,
+   "stars": 36968,
    "language": "Python",
    "created": "2026-12-15"
-  },
-  {
-   "name": "saadkamal/opensky",
-   "url": "https://github.com/saadkamal/opensky",
-   "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and W",
-   "stars": 6299,
-   "language": "JavaScript",
-   "created": "2026-12-14"
   },
   {
    "name": "jonathanmuller/NoModem",
    "url": "https://github.com/jonathanmuller/NoModem",
    "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell sc",
-   "stars": 6105,
+   "stars": 8215,
    "language": "C",
    "created": "2026-12-17"
   },
@@ -30,7 +22,7 @@
    "name": "azakhary/humanoit",
    "url": "https://github.com/azakhary/humanoit",
    "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-   "stars": 4478,
+   "stars": 5692,
    "language": "JavaScript",
    "created": "2026-12-15"
   },
@@ -38,32 +30,40 @@
    "name": "lymvista/DeskDive",
    "url": "https://github.com/lymvista/DeskDive",
    "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-   "stars": 4123,
+   "stars": 4654,
    "language": "Rust",
    "created": "2026-12-15"
   },
   {
-   "name": "nexu-io/opentv",
-   "url": "https://github.com/nexu-io/opentv",
-   "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, ",
-   "stars": 1656,
-   "language": "TypeScript",
-   "created": "2026-12-14"
-  },
-  {
    "name": "Bndrwe/bob",
    "url": "https://github.com/Bndrwe/bob",
-   "description": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
-   "stars": 1586,
+   "description": "3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies.",
+   "stars": 2554,
    "language": "Python",
    "created": "2026-12-18"
+  },
+  {
+   "name": "khanhduytran0/3uFPSync",
+   "url": "https://github.com/khanhduytran0/3uFPSync",
+   "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+   "stars": 1781,
+   "language": "Python",
+   "created": "2026-12-19"
   },
   {
    "name": "TiElixir/blender-anything",
    "url": "https://github.com/TiElixir/blender-anything",
    "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-   "stars": 1139,
+   "stars": 1691,
    "language": "Python",
+   "created": "2026-12-16"
+  },
+  {
+   "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+   "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+   "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+   "stars": 1485,
+   "language": "C++",
    "created": "2026-12-16"
   }
  ],
@@ -72,7 +72,7 @@
    "name": "walidboulanouar/freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-   "stars": 34429,
+   "stars": 36968,
    "language": "Python",
    "created": "2026-12-15"
   },
@@ -80,23 +80,15 @@
    "name": "lymvista/DeskDive",
    "url": "https://github.com/lymvista/DeskDive",
    "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-   "stars": 4123,
+   "stars": 4654,
    "language": "Rust",
    "created": "2026-12-15"
   },
   {
-   "name": "nexu-io/opentv",
-   "url": "https://github.com/nexu-io/opentv",
-   "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, ",
-   "stars": 1656,
-   "language": "TypeScript",
-   "created": "2026-12-14"
-  },
-  {
    "name": "Bndrwe/bob",
    "url": "https://github.com/Bndrwe/bob",
-   "description": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
-   "stars": 1586,
+   "description": "3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies.",
+   "stars": 2554,
    "language": "Python",
    "created": "2026-12-18"
   },
@@ -104,15 +96,23 @@
    "name": "TiElixir/blender-anything",
    "url": "https://github.com/TiElixir/blender-anything",
    "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-   "stars": 1139,
+   "stars": 1691,
    "language": "Python",
    "created": "2026-12-16"
+  },
+  {
+   "name": "Sudhendra/pretrain-index",
+   "url": "https://github.com/Sudhendra/pretrain-index",
+   "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+   "stars": 1266,
+   "language": "TypeScript",
+   "created": "2026-12-19"
   },
   {
    "name": "web-casa/divemakeup",
    "url": "https://github.com/web-casa/divemakeup",
    "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live",
-   "stars": 1087,
+   "stars": 1218,
    "language": "Go",
    "created": "2026-12-17"
   },
@@ -120,7 +120,7 @@
    "name": "xzx34/PaperDraw",
    "url": "https://github.com/xzx34/PaperDraw",
    "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
-   "stars": 959,
+   "stars": 1021,
    "language": "Python",
    "created": "2026-12-16"
   },
@@ -128,7 +128,7 @@
    "name": "huizhi-ai/AI-IAM",
    "url": "https://github.com/huizhi-ai/AI-IAM",
    "description": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
-   "stars": 843,
+   "stars": 898,
    "language": "Java",
    "created": "2026-12-16"
   }
