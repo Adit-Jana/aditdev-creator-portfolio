@@ -1,44 +1,28 @@
 {
- "updated": "2026-12-21T07:30Z",
- "since": "2026-12-14",
+ "updated": "2026-12-22T07:41Z",
+ "since": "2026-12-15",
  "all": [
-  {
-   "name": "walidboulanouar/freefall",
-   "url": "https://github.com/walidboulanouar/freefall",
-   "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-   "stars": 36968,
-   "language": "Python",
-   "created": "2026-12-15"
-  },
   {
    "name": "jonathanmuller/NoModem",
    "url": "https://github.com/jonathanmuller/NoModem",
    "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell sc",
-   "stars": 8215,
+   "stars": 9952,
    "language": "C",
    "created": "2026-12-17"
   },
   {
-   "name": "azakhary/humanoit",
-   "url": "https://github.com/azakhary/humanoit",
-   "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-   "stars": 5692,
-   "language": "JavaScript",
-   "created": "2026-12-15"
-  },
-  {
-   "name": "lymvista/DeskDive",
-   "url": "https://github.com/lymvista/DeskDive",
-   "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-   "stars": 4654,
-   "language": "Rust",
-   "created": "2026-12-15"
+   "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+   "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+   "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+   "stars": 3045,
+   "language": "C++",
+   "created": "2026-12-16"
   },
   {
    "name": "Bndrwe/bob",
    "url": "https://github.com/Bndrwe/bob",
-   "description": "3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies.",
-   "stars": 2554,
+   "description": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
+   "stars": 2905,
    "language": "Python",
    "created": "2026-12-18"
   },
@@ -46,7 +30,7 @@
    "name": "khanhduytran0/3uFPSync",
    "url": "https://github.com/khanhduytran0/3uFPSync",
    "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-   "stars": 1781,
+   "stars": 2012,
    "language": "Python",
    "created": "2026-12-19"
   },
@@ -54,49 +38,7 @@
    "name": "TiElixir/blender-anything",
    "url": "https://github.com/TiElixir/blender-anything",
    "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-   "stars": 1691,
-   "language": "Python",
-   "created": "2026-12-16"
-  },
-  {
-   "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-   "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-   "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
-   "stars": 1485,
-   "language": "C++",
-   "created": "2026-12-16"
-  }
- ],
- "ai": [
-  {
-   "name": "walidboulanouar/freefall",
-   "url": "https://github.com/walidboulanouar/freefall",
-   "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-   "stars": 36968,
-   "language": "Python",
-   "created": "2026-12-15"
-  },
-  {
-   "name": "lymvista/DeskDive",
-   "url": "https://github.com/lymvista/DeskDive",
-   "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-   "stars": 4654,
-   "language": "Rust",
-   "created": "2026-12-15"
-  },
-  {
-   "name": "Bndrwe/bob",
-   "url": "https://github.com/Bndrwe/bob",
-   "description": "3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies.",
-   "stars": 2554,
-   "language": "Python",
-   "created": "2026-12-18"
-  },
-  {
-   "name": "TiElixir/blender-anything",
-   "url": "https://github.com/TiElixir/blender-anything",
-   "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-   "stars": 1691,
+   "stars": 1889,
    "language": "Python",
    "created": "2026-12-16"
   },
@@ -104,7 +46,7 @@
    "name": "Sudhendra/pretrain-index",
    "url": "https://github.com/Sudhendra/pretrain-index",
    "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-   "stars": 1266,
+   "stars": 1693,
    "language": "TypeScript",
    "created": "2026-12-19"
   },
@@ -112,7 +54,49 @@
    "name": "web-casa/divemakeup",
    "url": "https://github.com/web-casa/divemakeup",
    "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live",
-   "stars": 1218,
+   "stars": 1314,
+   "language": "Go",
+   "created": "2026-12-17"
+  },
+  {
+   "name": "RitOnchain/opentick",
+   "url": "https://github.com/RitOnchain/opentick",
+   "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+   "stars": 1287,
+   "language": "HTML",
+   "created": "2026-12-19"
+  }
+ ],
+ "ai": [
+  {
+   "name": "Bndrwe/bob",
+   "url": "https://github.com/Bndrwe/bob",
+   "description": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
+   "stars": 2905,
+   "language": "Python",
+   "created": "2026-12-18"
+  },
+  {
+   "name": "TiElixir/blender-anything",
+   "url": "https://github.com/TiElixir/blender-anything",
+   "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+   "stars": 1889,
+   "language": "Python",
+   "created": "2026-12-16"
+  },
+  {
+   "name": "Sudhendra/pretrain-index",
+   "url": "https://github.com/Sudhendra/pretrain-index",
+   "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+   "stars": 1693,
+   "language": "TypeScript",
+   "created": "2026-12-19"
+  },
+  {
+   "name": "web-casa/divemakeup",
+   "url": "https://github.com/web-casa/divemakeup",
+   "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live",
+   "stars": 1314,
    "language": "Go",
    "created": "2026-12-17"
   },
@@ -120,7 +104,7 @@
    "name": "xzx34/PaperDraw",
    "url": "https://github.com/xzx34/PaperDraw",
    "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
-   "stars": 1021,
+   "stars": 1067,
    "language": "Python",
    "created": "2026-12-16"
   },
@@ -128,8 +112,24 @@
    "name": "huizhi-ai/AI-IAM",
    "url": "https://github.com/huizhi-ai/AI-IAM",
    "description": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
-   "stars": 898,
+   "stars": 861,
    "language": "Java",
+   "created": "2026-12-16"
+  },
+  {
+   "name": "jd-opensource/AnyDive",
+   "url": "https://github.com/jd-opensource/AnyDive",
+   "description": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
+   "stars": 703,
+   "language": "Python",
+   "created": "2026-12-17"
+  },
+  {
+   "name": "DanielOu1208/stardive",
+   "url": "https://github.com/DanielOu1208/stardive",
+   "description": "Voice-driven agent that operates an iPhone in real time, running on the phone.",
+   "stars": 629,
+   "language": "Swift",
    "created": "2026-12-16"
   }
  ]
