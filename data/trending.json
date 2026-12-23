@@ -1,28 +1,20 @@
 {
- "updated": "2026-12-22T07:41Z",
- "since": "2026-12-15",
+ "updated": "2026-12-23T07:30Z",
+ "since": "2026-12-16",
  "all": [
   {
    "name": "jonathanmuller/NoModem",
    "url": "https://github.com/jonathanmuller/NoModem",
    "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell sc",
-   "stars": 9952,
+   "stars": 10733,
    "language": "C",
    "created": "2026-12-17"
   },
   {
-   "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-   "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-   "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
-   "stars": 3045,
-   "language": "C++",
-   "created": "2026-12-16"
-  },
-  {
    "name": "Bndrwe/bob",
    "url": "https://github.com/Bndrwe/bob",
-   "description": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
-   "stars": 2905,
+   "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+   "stars": 3217,
    "language": "Python",
    "created": "2026-12-18"
   },
@@ -30,65 +22,65 @@
    "name": "khanhduytran0/3uFPSync",
    "url": "https://github.com/khanhduytran0/3uFPSync",
    "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-   "stars": 2012,
+   "stars": 2063,
    "language": "Python",
    "created": "2026-12-19"
-  },
-  {
-   "name": "TiElixir/blender-anything",
-   "url": "https://github.com/TiElixir/blender-anything",
-   "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-   "stars": 1889,
-   "language": "Python",
-   "created": "2026-12-16"
   },
   {
    "name": "Sudhendra/pretrain-index",
    "url": "https://github.com/Sudhendra/pretrain-index",
    "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-   "stars": 1693,
+   "stars": 1743,
    "language": "TypeScript",
+   "created": "2026-12-19"
+  },
+  {
+   "name": "RitOnchain/opentick",
+   "url": "https://github.com/RitOnchain/opentick",
+   "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+   "stars": 1384,
+   "language": "HTML",
    "created": "2026-12-19"
   },
   {
    "name": "web-casa/divemakeup",
    "url": "https://github.com/web-casa/divemakeup",
    "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live",
-   "stars": 1314,
+   "stars": 1362,
    "language": "Go",
    "created": "2026-12-17"
   },
   {
-   "name": "RitOnchain/opentick",
-   "url": "https://github.com/RitOnchain/opentick",
-   "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
-   "stars": 1287,
-   "language": "HTML",
-   "created": "2026-12-19"
+   "name": "whstudio123/ChipCell",
+   "url": "https://github.com/whstudio123/ChipCell",
+   "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded ",
+   "stars": 982,
+   "language": "C",
+   "created": "2026-12-21"
+  },
+  {
+   "name": "qybaihe/skyphone",
+   "url": "https://github.com/qybaihe/skyphone",
+   "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text command",
+   "stars": 869,
+   "language": "Rust",
+   "created": "2026-12-20"
   }
  ],
  "ai": [
   {
    "name": "Bndrwe/bob",
    "url": "https://github.com/Bndrwe/bob",
-   "description": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
-   "stars": 2905,
+   "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+   "stars": 3217,
    "language": "Python",
    "created": "2026-12-18"
-  },
-  {
-   "name": "TiElixir/blender-anything",
-   "url": "https://github.com/TiElixir/blender-anything",
-   "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-   "stars": 1889,
-   "language": "Python",
-   "created": "2026-12-16"
   },
   {
    "name": "Sudhendra/pretrain-index",
    "url": "https://github.com/Sudhendra/pretrain-index",
    "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-   "stars": 1693,
+   "stars": 1743,
    "language": "TypeScript",
    "created": "2026-12-19"
   },
@@ -96,41 +88,49 @@
    "name": "web-casa/divemakeup",
    "url": "https://github.com/web-casa/divemakeup",
    "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live",
-   "stars": 1314,
+   "stars": 1362,
    "language": "Go",
    "created": "2026-12-17"
   },
   {
-   "name": "xzx34/PaperDraw",
-   "url": "https://github.com/xzx34/PaperDraw",
-   "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
-   "stars": 1067,
-   "language": "Python",
-   "created": "2026-12-16"
-  },
-  {
-   "name": "huizhi-ai/AI-IAM",
-   "url": "https://github.com/huizhi-ai/AI-IAM",
-   "description": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
-   "stars": 861,
-   "language": "Java",
-   "created": "2026-12-16"
+   "name": "qybaihe/skyphone",
+   "url": "https://github.com/qybaihe/skyphone",
+   "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text command",
+   "stars": 869,
+   "language": "Rust",
+   "created": "2026-12-20"
   },
   {
    "name": "jd-opensource/AnyDive",
    "url": "https://github.com/jd-opensource/AnyDive",
    "description": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
-   "stars": 703,
-   "language": "Python",
+   "stars": 750,
+   "language": "JavaScript",
    "created": "2026-12-17"
   },
   {
-   "name": "DanielOu1208/stardive",
-   "url": "https://github.com/DanielOu1208/stardive",
-   "description": "Voice-driven agent that operates an iPhone in real time, running on the phone.",
-   "stars": 629,
+   "name": "JoasASantos/artex-arsenal-kit",
+   "url": "https://github.com/JoasASantos/artex-arsenal-kit",
+   "description": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
+   "stars": 664,
+   "language": "Python",
+   "created": "2026-12-18"
+  },
+  {
+   "name": "gmidave/ai-motion-studio",
+   "url": "https://github.com/gmidave/ai-motion-studio",
+   "description": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
+   "stars": 461,
+   "language": "Shell",
+   "created": "2026-12-17"
+  },
+  {
+   "name": "PycKamil/skyfall",
+   "url": "https://github.com/PycKamil/skyfall",
+   "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+   "stars": 442,
    "language": "Swift",
-   "created": "2026-12-16"
+   "created": "2026-12-19"
   }
  ]
 }
