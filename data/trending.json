@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-23T07:30Z",
- "since": "2026-12-16",
+ "updated": "2026-12-24T07:36Z",
+ "since": "2026-12-17",
  "all": [
-  {
-   "name": "jonathanmuller/NoModem",
-   "url": "https://github.com/jonathanmuller/NoModem",
-   "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell sc",
-   "stars": 10733,
-   "language": "C",
-   "created": "2026-12-17"
-  },
   {
    "name": "Bndrwe/bob",
    "url": "https://github.com/Bndrwe/bob",
    "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
-   "stars": 3217,
+   "stars": 3604,
    "language": "Python",
    "created": "2026-12-18"
+  },
+  {
+   "name": "PycKamil/skyfall",
+   "url": "https://github.com/PycKamil/skyfall",
+   "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+   "stars": 2232,
+   "language": "Swift",
+   "created": "2026-12-19"
   },
   {
    "name": "khanhduytran0/3uFPSync",
    "url": "https://github.com/khanhduytran0/3uFPSync",
    "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-   "stars": 2063,
+   "stars": 2110,
    "language": "Python",
    "created": "2026-12-19"
   },
@@ -30,7 +30,7 @@
    "name": "Sudhendra/pretrain-index",
    "url": "https://github.com/Sudhendra/pretrain-index",
    "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-   "stars": 1743,
+   "stars": 1783,
    "language": "TypeScript",
    "created": "2026-12-19"
   },
@@ -38,23 +38,15 @@
    "name": "RitOnchain/opentick",
    "url": "https://github.com/RitOnchain/opentick",
    "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
-   "stars": 1384,
+   "stars": 1482,
    "language": "HTML",
    "created": "2026-12-19"
-  },
-  {
-   "name": "web-casa/divemakeup",
-   "url": "https://github.com/web-casa/divemakeup",
-   "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live",
-   "stars": 1362,
-   "language": "Go",
-   "created": "2026-12-17"
   },
   {
    "name": "whstudio123/ChipCell",
    "url": "https://github.com/whstudio123/ChipCell",
    "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded ",
-   "stars": 982,
+   "stars": 1105,
    "language": "C",
    "created": "2026-12-21"
   },
@@ -62,9 +54,17 @@
    "name": "qybaihe/skyphone",
    "url": "https://github.com/qybaihe/skyphone",
    "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text command",
-   "stars": 869,
+   "stars": 1019,
    "language": "Rust",
    "created": "2026-12-20"
+  },
+  {
+   "name": "JoasASantos/artex-arsenal-kit",
+   "url": "https://github.com/JoasASantos/artex-arsenal-kit",
+   "description": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
+   "stars": 707,
+   "language": "Python",
+   "created": "2026-12-18"
   }
  ],
  "ai": [
@@ -72,64 +72,64 @@
    "name": "Bndrwe/bob",
    "url": "https://github.com/Bndrwe/bob",
    "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
-   "stars": 3217,
+   "stars": 3604,
    "language": "Python",
    "created": "2026-12-18"
-  },
-  {
-   "name": "Sudhendra/pretrain-index",
-   "url": "https://github.com/Sudhendra/pretrain-index",
-   "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-   "stars": 1743,
-   "language": "TypeScript",
-   "created": "2026-12-19"
-  },
-  {
-   "name": "web-casa/divemakeup",
-   "url": "https://github.com/web-casa/divemakeup",
-   "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live",
-   "stars": 1362,
-   "language": "Go",
-   "created": "2026-12-17"
-  },
-  {
-   "name": "qybaihe/skyphone",
-   "url": "https://github.com/qybaihe/skyphone",
-   "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text command",
-   "stars": 869,
-   "language": "Rust",
-   "created": "2026-12-20"
-  },
-  {
-   "name": "jd-opensource/AnyDive",
-   "url": "https://github.com/jd-opensource/AnyDive",
-   "description": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
-   "stars": 750,
-   "language": "JavaScript",
-   "created": "2026-12-17"
-  },
-  {
-   "name": "JoasASantos/artex-arsenal-kit",
-   "url": "https://github.com/JoasASantos/artex-arsenal-kit",
-   "description": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
-   "stars": 664,
-   "language": "Python",
-   "created": "2026-12-18"
-  },
-  {
-   "name": "gmidave/ai-motion-studio",
-   "url": "https://github.com/gmidave/ai-motion-studio",
-   "description": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
-   "stars": 461,
-   "language": "Shell",
-   "created": "2026-12-17"
   },
   {
    "name": "PycKamil/skyfall",
    "url": "https://github.com/PycKamil/skyfall",
    "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-   "stars": 442,
+   "stars": 2232,
    "language": "Swift",
+   "created": "2026-12-19"
+  },
+  {
+   "name": "Sudhendra/pretrain-index",
+   "url": "https://github.com/Sudhendra/pretrain-index",
+   "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+   "stars": 1783,
+   "language": "TypeScript",
+   "created": "2026-12-19"
+  },
+  {
+   "name": "qybaihe/skyphone",
+   "url": "https://github.com/qybaihe/skyphone",
+   "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text command",
+   "stars": 1019,
+   "language": "Rust",
+   "created": "2026-12-20"
+  },
+  {
+   "name": "JoasASantos/artex-arsenal-kit",
+   "url": "https://github.com/JoasASantos/artex-arsenal-kit",
+   "description": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
+   "stars": 707,
+   "language": "Python",
+   "created": "2026-12-18"
+  },
+  {
+   "name": "thom-heinrich/piratecontextprotocol",
+   "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+   "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET",
+   "stars": 599,
+   "language": "Python",
+   "created": "2026-12-20"
+  },
+  {
+   "name": "erfanzar/inferrax",
+   "url": "https://github.com/erfanzar/inferrax",
+   "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+   "stars": 471,
+   "language": "Rust",
+   "created": "2026-12-22"
+  },
+  {
+   "name": "tt-a1i/html-canvas",
+   "url": "https://github.com/tt-a1i/html-canvas",
+   "description": "Compare interactive HTML prototypes on a local canvas and share pinned feedback with your coding agent.",
+   "stars": 295,
+   "language": "JavaScript",
    "created": "2026-12-19"
   }
  ]
