@@ -1,52 +1,28 @@
 {
- "updated": "2026-12-25T07:49Z",
- "since": "2026-12-18",
+ "updated": "2026-12-26T07:29Z",
+ "since": "2026-12-19",
  "all": [
   {
    "name": "yetone/alma",
    "url": "https://github.com/yetone/alma",
    "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-   "stars": 2853,
+   "stars": 5454,
    "language": "Go",
    "created": "2026-12-24"
   },
   {
-   "name": "PycKamil/skyfall",
-   "url": "https://github.com/PycKamil/skyfall",
-   "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-   "stars": 2771,
-   "language": "Swift",
-   "created": "2026-12-19"
-  },
-  {
-   "name": "khanhduytran0/3uFPSync",
-   "url": "https://github.com/khanhduytran0/3uFPSync",
-   "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-   "stars": 2170,
-   "language": "Python",
-   "created": "2026-12-19"
-  },
-  {
-   "name": "Sudhendra/pretrain-index",
-   "url": "https://github.com/Sudhendra/pretrain-index",
-   "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-   "stars": 1800,
-   "language": "TypeScript",
-   "created": "2026-12-19"
-  },
-  {
-   "name": "RitOnchain/opentick",
-   "url": "https://github.com/RitOnchain/opentick",
-   "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
-   "stars": 1550,
-   "language": "HTML",
-   "created": "2026-12-19"
+   "name": "fursonek/smooth",
+   "url": "https://github.com/fursonek/smooth",
+   "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+   "stars": 3690,
+   "language": "Rust",
+   "created": "2026-12-24"
   },
   {
    "name": "whstudio123/ChipCell",
    "url": "https://github.com/whstudio123/ChipCell",
    "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded ",
-   "stars": 1175,
+   "stars": 1206,
    "language": "C",
    "created": "2026-12-21"
   },
@@ -54,7 +30,7 @@
    "name": "adaptyteam/paywall-expert",
    "url": "https://github.com/adaptyteam/paywall-expert",
    "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-   "stars": 1147,
+   "stars": 1205,
    "language": "Python",
    "created": "2026-12-24"
   },
@@ -62,7 +38,31 @@
    "name": "qybaihe/skyphone",
    "url": "https://github.com/qybaihe/skyphone",
    "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text command",
-   "stars": 1113,
+   "stars": 1168,
+   "language": "Rust",
+   "created": "2026-12-20"
+  },
+  {
+   "name": "thom-heinrich/piratecontextprotocol",
+   "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+   "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET",
+   "stars": 973,
+   "language": "Python",
+   "created": "2026-12-20"
+  },
+  {
+   "name": "Symbolia-Assurance/hybrid-cls-v2",
+   "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+   "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+   "stars": 962,
+   "language": "Python",
+   "created": "2026-12-25"
+  },
+  {
+   "name": "Sujalx77/Rustyrar",
+   "url": "https://github.com/Sujalx77/Rustyrar",
+   "description": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
+   "stars": 946,
    "language": "Rust",
    "created": "2026-12-20"
   }
@@ -72,31 +72,15 @@
    "name": "yetone/alma",
    "url": "https://github.com/yetone/alma",
    "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-   "stars": 2853,
+   "stars": 5454,
    "language": "Go",
    "created": "2026-12-24"
-  },
-  {
-   "name": "PycKamil/skyfall",
-   "url": "https://github.com/PycKamil/skyfall",
-   "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-   "stars": 2771,
-   "language": "Swift",
-   "created": "2026-12-19"
-  },
-  {
-   "name": "Sudhendra/pretrain-index",
-   "url": "https://github.com/Sudhendra/pretrain-index",
-   "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-   "stars": 1800,
-   "language": "TypeScript",
-   "created": "2026-12-19"
   },
   {
    "name": "adaptyteam/paywall-expert",
    "url": "https://github.com/adaptyteam/paywall-expert",
    "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-   "stars": 1147,
+   "stars": 1205,
    "language": "Python",
    "created": "2026-12-24"
   },
@@ -104,7 +88,7 @@
    "name": "qybaihe/skyphone",
    "url": "https://github.com/qybaihe/skyphone",
    "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text command",
-   "stars": 1113,
+   "stars": 1168,
    "language": "Rust",
    "created": "2026-12-20"
   },
@@ -112,25 +96,41 @@
    "name": "thom-heinrich/piratecontextprotocol",
    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
    "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET",
-   "stars": 804,
+   "stars": 973,
    "language": "Python",
    "created": "2026-12-20"
+  },
+  {
+   "name": "pingdotgg/t3os",
+   "url": "https://github.com/pingdotgg/t3os",
+   "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+   "stars": 918,
+   "language": "Python",
+   "created": "2026-12-21"
   },
   {
    "name": "erfanzar/inferrax",
    "url": "https://github.com/erfanzar/inferrax",
    "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-   "stars": 733,
+   "stars": 806,
    "language": "Rust",
    "created": "2026-12-22"
   },
   {
-   "name": "OnlyTerp/TerpPilot",
-   "url": "https://github.com/OnlyTerp/TerpPilot",
-   "description": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
-   "stars": 342,
+   "name": "context-dot-dev/blood-browser",
+   "url": "https://github.com/context-dot-dev/blood-browser",
+   "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+   "stars": 726,
+   "language": "JavaScript",
+   "created": "2026-12-25"
+  },
+  {
+   "name": "Abomination81/magic-scraper",
+   "url": "https://github.com/Abomination81/magic-scraper",
+   "description": "A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.",
+   "stars": 560,
    "language": "Python",
-   "created": "2026-12-22"
+   "created": "2026-12-24"
   }
  ]
 }
