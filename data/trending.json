@@ -1,28 +1,52 @@
 {
- "updated": "2026-12-26T07:29Z",
- "since": "2026-12-19",
+ "updated": "2026-12-27T07:28Z",
+ "since": "2026-12-20",
  "all": [
-  {
-   "name": "yetone/alma",
-   "url": "https://github.com/yetone/alma",
-   "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-   "stars": 5454,
-   "language": "Go",
-   "created": "2026-12-24"
-  },
   {
    "name": "fursonek/smooth",
    "url": "https://github.com/fursonek/smooth",
    "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-   "stars": 3690,
+   "stars": 6900,
    "language": "Rust",
    "created": "2026-12-24"
+  },
+  {
+   "name": "yetone/alma",
+   "url": "https://github.com/yetone/alma",
+   "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+   "stars": 6337,
+   "language": "Go",
+   "created": "2026-12-24"
+  },
+  {
+   "name": "anomalyco/bloodshot",
+   "url": "https://github.com/anomalyco/bloodshot",
+   "description": "A code-first film studio written in Blood",
+   "stars": 3381,
+   "language": "C",
+   "created": "2026-12-25"
+  },
+  {
+   "name": "context-dot-dev/blood-browser",
+   "url": "https://github.com/context-dot-dev/blood-browser",
+   "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+   "stars": 2423,
+   "language": "JavaScript",
+   "created": "2026-12-25"
+  },
+  {
+   "name": "pingdotgg/t3os",
+   "url": "https://github.com/pingdotgg/t3os",
+   "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+   "stars": 1446,
+   "language": "Python",
+   "created": "2026-12-21"
   },
   {
    "name": "whstudio123/ChipCell",
    "url": "https://github.com/whstudio123/ChipCell",
    "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded ",
-   "stars": 1206,
+   "stars": 1253,
    "language": "C",
    "created": "2026-12-21"
   },
@@ -30,41 +54,17 @@
    "name": "adaptyteam/paywall-expert",
    "url": "https://github.com/adaptyteam/paywall-expert",
    "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-   "stars": 1205,
+   "stars": 1222,
    "language": "Python",
    "created": "2026-12-24"
   },
   {
-   "name": "qybaihe/skyphone",
-   "url": "https://github.com/qybaihe/skyphone",
-   "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text command",
-   "stars": 1168,
-   "language": "Rust",
-   "created": "2026-12-20"
-  },
-  {
-   "name": "thom-heinrich/piratecontextprotocol",
-   "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-   "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET",
-   "stars": 973,
-   "language": "Python",
-   "created": "2026-12-20"
-  },
-  {
-   "name": "Symbolia-Assurance/hybrid-cls-v2",
-   "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
-   "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
-   "stars": 962,
-   "language": "Python",
+   "name": "rysana-os/ftlc",
+   "url": "https://github.com/rysana-os/ftlc",
+   "description": "FTLC is a C and C++ compiler",
+   "stars": 1125,
+   "language": "C++",
    "created": "2026-12-25"
-  },
-  {
-   "name": "Sujalx77/Rustyrar",
-   "url": "https://github.com/Sujalx77/Rustyrar",
-   "description": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
-   "stars": 946,
-   "language": "Rust",
-   "created": "2026-12-20"
   }
  ],
  "ai": [
@@ -72,65 +72,65 @@
    "name": "yetone/alma",
    "url": "https://github.com/yetone/alma",
    "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-   "stars": 5454,
+   "stars": 6337,
    "language": "Go",
    "created": "2026-12-24"
-  },
-  {
-   "name": "adaptyteam/paywall-expert",
-   "url": "https://github.com/adaptyteam/paywall-expert",
-   "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-   "stars": 1205,
-   "language": "Python",
-   "created": "2026-12-24"
-  },
-  {
-   "name": "qybaihe/skyphone",
-   "url": "https://github.com/qybaihe/skyphone",
-   "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text command",
-   "stars": 1168,
-   "language": "Rust",
-   "created": "2026-12-20"
-  },
-  {
-   "name": "thom-heinrich/piratecontextprotocol",
-   "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-   "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET",
-   "stars": 973,
-   "language": "Python",
-   "created": "2026-12-20"
-  },
-  {
-   "name": "pingdotgg/t3os",
-   "url": "https://github.com/pingdotgg/t3os",
-   "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
-   "stars": 918,
-   "language": "Python",
-   "created": "2026-12-21"
-  },
-  {
-   "name": "erfanzar/inferrax",
-   "url": "https://github.com/erfanzar/inferrax",
-   "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-   "stars": 806,
-   "language": "Rust",
-   "created": "2026-12-22"
   },
   {
    "name": "context-dot-dev/blood-browser",
    "url": "https://github.com/context-dot-dev/blood-browser",
    "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-   "stars": 726,
+   "stars": 2423,
    "language": "JavaScript",
    "created": "2026-12-25"
+  },
+  {
+   "name": "pingdotgg/t3os",
+   "url": "https://github.com/pingdotgg/t3os",
+   "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+   "stars": 1446,
+   "language": "Python",
+   "created": "2026-12-21"
+  },
+  {
+   "name": "adaptyteam/paywall-expert",
+   "url": "https://github.com/adaptyteam/paywall-expert",
+   "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+   "stars": 1222,
+   "language": "Python",
+   "created": "2026-12-24"
+  },
+  {
+   "name": "erfanzar/inferrax",
+   "url": "https://github.com/erfanzar/inferrax",
+   "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+   "stars": 868,
+   "language": "Rust",
+   "created": "2026-12-22"
+  },
+  {
+   "name": "OnlyTerp/TerpPilot",
+   "url": "https://github.com/OnlyTerp/TerpPilot",
+   "description": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
+   "stars": 623,
+   "language": "Python",
+   "created": "2026-12-22"
   },
   {
    "name": "Abomination81/magic-scraper",
    "url": "https://github.com/Abomination81/magic-scraper",
    "description": "A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.",
-   "stars": 560,
+   "stars": 595,
    "language": "Python",
    "created": "2026-12-24"
+  },
+  {
+   "name": "danielwh2/dormer",
+   "url": "https://github.com/danielwh2/dormer",
+   "description": "A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.",
+   "stars": 454,
+   "language": "Rust",
+   "created": "2026-12-23"
   }
  ]
 }
