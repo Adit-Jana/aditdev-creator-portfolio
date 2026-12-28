@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-27T07:28Z",
- "since": "2026-12-20",
+ "updated": "2026-12-28T08:27Z",
+ "since": "2026-12-21",
  "all": [
   {
    "name": "fursonek/smooth",
    "url": "https://github.com/fursonek/smooth",
    "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-   "stars": 6900,
+   "stars": 9563,
    "language": "Rust",
    "created": "2026-12-24"
   },
@@ -14,7 +14,7 @@
    "name": "yetone/alma",
    "url": "https://github.com/yetone/alma",
    "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-   "stars": 6337,
+   "stars": 7366,
    "language": "Go",
    "created": "2026-12-24"
   },
@@ -22,7 +22,7 @@
    "name": "anomalyco/bloodshot",
    "url": "https://github.com/anomalyco/bloodshot",
    "description": "A code-first film studio written in Blood",
-   "stars": 3381,
+   "stars": 4927,
    "language": "C",
    "created": "2026-12-25"
   },
@@ -30,40 +30,40 @@
    "name": "context-dot-dev/blood-browser",
    "url": "https://github.com/context-dot-dev/blood-browser",
    "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-   "stars": 2423,
+   "stars": 3629,
    "language": "JavaScript",
    "created": "2026-12-25"
   },
   {
-   "name": "pingdotgg/t3os",
-   "url": "https://github.com/pingdotgg/t3os",
-   "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
-   "stars": 1446,
-   "language": "Python",
-   "created": "2026-12-21"
+   "name": "everettjf/PocketNT",
+   "url": "https://github.com/everettjf/PocketNT",
+   "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+   "stars": 1456,
+   "language": "C++",
+   "created": "2026-12-26"
   },
   {
-   "name": "whstudio123/ChipCell",
-   "url": "https://github.com/whstudio123/ChipCell",
-   "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded ",
-   "stars": 1253,
-   "language": "C",
-   "created": "2026-12-21"
+   "name": "cihataykas/talktofit-3d-exercises",
+   "url": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
+   "stars": 1396,
+   "language": "Python",
+   "created": "2026-12-23"
   },
   {
    "name": "adaptyteam/paywall-expert",
    "url": "https://github.com/adaptyteam/paywall-expert",
    "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-   "stars": 1222,
+   "stars": 1243,
    "language": "Python",
    "created": "2026-12-24"
   },
   {
-   "name": "rysana-os/ftlc",
-   "url": "https://github.com/rysana-os/ftlc",
-   "description": "FTLC is a C and C++ compiler",
-   "stars": 1125,
-   "language": "C++",
+   "name": "Symbolia-Assurance/hybrid-cls-v2",
+   "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+   "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+   "stars": 1101,
+   "language": "Python",
    "created": "2026-12-25"
   }
  ],
@@ -72,7 +72,7 @@
    "name": "yetone/alma",
    "url": "https://github.com/yetone/alma",
    "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-   "stars": 6337,
+   "stars": 7366,
    "language": "Go",
    "created": "2026-12-24"
   },
@@ -80,23 +80,15 @@
    "name": "context-dot-dev/blood-browser",
    "url": "https://github.com/context-dot-dev/blood-browser",
    "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-   "stars": 2423,
+   "stars": 3629,
    "language": "JavaScript",
    "created": "2026-12-25"
-  },
-  {
-   "name": "pingdotgg/t3os",
-   "url": "https://github.com/pingdotgg/t3os",
-   "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
-   "stars": 1446,
-   "language": "Python",
-   "created": "2026-12-21"
   },
   {
    "name": "adaptyteam/paywall-expert",
    "url": "https://github.com/adaptyteam/paywall-expert",
    "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-   "stars": 1222,
+   "stars": 1243,
    "language": "Python",
    "created": "2026-12-24"
   },
@@ -104,15 +96,23 @@
    "name": "erfanzar/inferrax",
    "url": "https://github.com/erfanzar/inferrax",
    "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-   "stars": 868,
+   "stars": 1001,
    "language": "Rust",
    "created": "2026-12-22"
+  },
+  {
+   "name": "AgentlyLabs/OpenFactory",
+   "url": "https://github.com/AgentlyLabs/OpenFactory",
+   "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you ",
+   "stars": 731,
+   "language": "JavaScript",
+   "created": "2026-12-24"
   },
   {
    "name": "OnlyTerp/TerpPilot",
    "url": "https://github.com/OnlyTerp/TerpPilot",
    "description": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
-   "stars": 623,
+   "stars": 674,
    "language": "Python",
    "created": "2026-12-22"
   },
@@ -120,17 +120,17 @@
    "name": "Abomination81/magic-scraper",
    "url": "https://github.com/Abomination81/magic-scraper",
    "description": "A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.",
-   "stars": 595,
+   "stars": 606,
    "language": "Python",
    "created": "2026-12-24"
   },
   {
-   "name": "danielwh2/dormer",
-   "url": "https://github.com/danielwh2/dormer",
-   "description": "A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.",
-   "stars": 454,
-   "language": "Rust",
-   "created": "2026-12-23"
+   "name": "samyin999/busy-clawd",
+   "url": "https://github.com/samyin999/busy-clawd",
+   "description": "A small Clawd on Claude Code's message box who acts out what Claude is doing",
+   "stars": 588,
+   "language": "TypeScript",
+   "created": "2026-12-25"
   }
  ]
 }
