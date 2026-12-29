@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-28T08:27Z",
- "since": "2026-12-21",
+ "updated": "2026-12-29T08:34Z",
+ "since": "2026-12-22",
  "all": [
   {
    "name": "fursonek/smooth",
    "url": "https://github.com/fursonek/smooth",
    "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-   "stars": 9563,
+   "stars": 11201,
    "language": "Rust",
    "created": "2026-12-24"
   },
@@ -14,7 +14,7 @@
    "name": "yetone/alma",
    "url": "https://github.com/yetone/alma",
    "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-   "stars": 7366,
+   "stars": 7884,
    "language": "Go",
    "created": "2026-12-24"
   },
@@ -22,7 +22,7 @@
    "name": "anomalyco/bloodshot",
    "url": "https://github.com/anomalyco/bloodshot",
    "description": "A code-first film studio written in Blood",
-   "stars": 4927,
+   "stars": 6290,
    "language": "C",
    "created": "2026-12-25"
   },
@@ -30,7 +30,7 @@
    "name": "context-dot-dev/blood-browser",
    "url": "https://github.com/context-dot-dev/blood-browser",
    "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-   "stars": 3629,
+   "stars": 4504,
    "language": "JavaScript",
    "created": "2026-12-25"
   },
@@ -38,7 +38,7 @@
    "name": "everettjf/PocketNT",
    "url": "https://github.com/everettjf/PocketNT",
    "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
-   "stars": 1456,
+   "stars": 1899,
    "language": "C++",
    "created": "2026-12-26"
   },
@@ -46,7 +46,7 @@
    "name": "cihataykas/talktofit-3d-exercises",
    "url": "https://github.com/cihataykas/talktofit-3d-exercises",
    "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
-   "stars": 1396,
+   "stars": 1509,
    "language": "Python",
    "created": "2026-12-23"
   },
@@ -54,7 +54,7 @@
    "name": "adaptyteam/paywall-expert",
    "url": "https://github.com/adaptyteam/paywall-expert",
    "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-   "stars": 1243,
+   "stars": 1265,
    "language": "Python",
    "created": "2026-12-24"
   },
@@ -62,7 +62,7 @@
    "name": "Symbolia-Assurance/hybrid-cls-v2",
    "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
    "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
-   "stars": 1101,
+   "stars": 1120,
    "language": "Python",
    "created": "2026-12-25"
   }
@@ -72,7 +72,7 @@
    "name": "yetone/alma",
    "url": "https://github.com/yetone/alma",
    "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-   "stars": 7366,
+   "stars": 7884,
    "language": "Go",
    "created": "2026-12-24"
   },
@@ -80,7 +80,7 @@
    "name": "context-dot-dev/blood-browser",
    "url": "https://github.com/context-dot-dev/blood-browser",
    "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-   "stars": 3629,
+   "stars": 4504,
    "language": "JavaScript",
    "created": "2026-12-25"
   },
@@ -88,49 +88,49 @@
    "name": "adaptyteam/paywall-expert",
    "url": "https://github.com/adaptyteam/paywall-expert",
    "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-   "stars": 1243,
+   "stars": 1265,
    "language": "Python",
    "created": "2026-12-24"
-  },
-  {
-   "name": "erfanzar/inferrax",
-   "url": "https://github.com/erfanzar/inferrax",
-   "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-   "stars": 1001,
-   "language": "Rust",
-   "created": "2026-12-22"
   },
   {
    "name": "AgentlyLabs/OpenFactory",
    "url": "https://github.com/AgentlyLabs/OpenFactory",
    "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you ",
-   "stars": 731,
+   "stars": 990,
    "language": "JavaScript",
    "created": "2026-12-24"
   },
   {
-   "name": "OnlyTerp/TerpPilot",
-   "url": "https://github.com/OnlyTerp/TerpPilot",
-   "description": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
-   "stars": 674,
-   "language": "Python",
-   "created": "2026-12-22"
+   "name": "EddizEge/nobody",
+   "url": "https://github.com/EddizEge/nobody",
+   "description": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D sc",
+   "stars": 722,
+   "language": "TypeScript",
+   "created": "2026-12-27"
   },
   {
-   "name": "Abomination81/magic-scraper",
-   "url": "https://github.com/Abomination81/magic-scraper",
-   "description": "A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.",
-   "stars": 606,
-   "language": "Python",
-   "created": "2026-12-24"
+   "name": "sherwinvishesh/bungee",
+   "url": "https://github.com/sherwinvishesh/bungee",
+   "description": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
+   "stars": 697,
+   "language": "TypeScript",
+   "created": "2026-12-23"
   },
   {
    "name": "samyin999/busy-clawd",
    "url": "https://github.com/samyin999/busy-clawd",
    "description": "A small Clawd on Claude Code's message box who acts out what Claude is doing",
-   "stars": 588,
+   "stars": 668,
    "language": "TypeScript",
    "created": "2026-12-25"
+  },
+  {
+   "name": "Abomination81/magic-scraper",
+   "url": "https://github.com/Abomination81/magic-scraper",
+   "description": "A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.",
+   "stars": 620,
+   "language": "Python",
+   "created": "2026-12-24"
   }
  ]
 }
