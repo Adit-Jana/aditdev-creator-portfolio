@@ -1,28 +1,12 @@
 {
- "updated": "2026-12-30T08:08Z",
- "since": "2026-12-23",
+ "updated": "2026-12-31T08:09Z",
+ "since": "2026-12-24",
  "all": [
-  {
-   "name": "fursonek/smooth",
-   "url": "https://github.com/fursonek/smooth",
-   "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-   "stars": 12497,
-   "language": "Rust",
-   "created": "2026-12-24"
-  },
-  {
-   "name": "yetone/alma",
-   "url": "https://github.com/yetone/alma",
-   "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-   "stars": 8154,
-   "language": "Go",
-   "created": "2026-12-24"
-  },
   {
    "name": "anomalyco/bloodshot",
    "url": "https://github.com/anomalyco/bloodshot",
    "description": "A code-first film studio written in Blood",
-   "stars": 7151,
+   "stars": 7956,
    "language": "C",
    "created": "2026-12-25"
   },
@@ -30,7 +14,7 @@
    "name": "context-dot-dev/blood-browser",
    "url": "https://github.com/context-dot-dev/blood-browser",
    "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-   "stars": 5130,
+   "stars": 5664,
    "language": "JavaScript",
    "created": "2026-12-25"
   },
@@ -38,81 +22,81 @@
    "name": "zhinea/tinydroid",
    "url": "https://github.com/zhinea/tinydroid",
    "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-   "stars": 2831,
-   "language": "C",
+   "stars": 3971,
+   "language": "Rust",
    "created": "2026-12-28"
   },
   {
    "name": "everettjf/PocketNT",
    "url": "https://github.com/everettjf/PocketNT",
    "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
-   "stars": 2732,
+   "stars": 3662,
    "language": "C++",
    "created": "2026-12-26"
-  },
-  {
-   "name": "andrew-babo/gflow4ai",
-   "url": "https://github.com/andrew-babo/gflow4ai",
-   "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
-   "stars": 2102,
-   "language": "TypeScript",
-   "created": "2026-12-29"
   },
   {
    "name": "NarYuki/Droidmony",
    "url": "https://github.com/NarYuki/Droidmony",
    "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
-   "stars": 1987,
+   "stars": 2926,
    "language": "Kotlin",
    "created": "2026-12-28"
-  }
- ],
- "ai": [
-  {
-   "name": "yetone/alma",
-   "url": "https://github.com/yetone/alma",
-   "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-   "stars": 8154,
-   "language": "Go",
-   "created": "2026-12-24"
   },
   {
-   "name": "context-dot-dev/blood-browser",
-   "url": "https://github.com/context-dot-dev/blood-browser",
-   "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-   "stars": 5130,
-   "language": "JavaScript",
-   "created": "2026-12-25"
+   "name": "DeadInternetStudios/wet-pixels",
+   "url": "https://github.com/DeadInternetStudios/wet-pixels",
+   "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+   "stars": 2857,
+   "language": "Python",
+   "created": "2026-12-30"
   },
   {
    "name": "andrew-babo/gflow4ai",
    "url": "https://github.com/andrew-babo/gflow4ai",
    "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
-   "stars": 2102,
+   "stars": 2139,
    "language": "TypeScript",
    "created": "2026-12-29"
-  },
-  {
-   "name": "adaptyteam/paywall-expert",
-   "url": "https://github.com/adaptyteam/paywall-expert",
-   "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-   "stars": 1272,
-   "language": "Python",
-   "created": "2026-12-24"
-  },
-  {
-   "name": "AgentlyLabs/OpenFactory",
-   "url": "https://github.com/AgentlyLabs/OpenFactory",
-   "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you ",
-   "stars": 1237,
-   "language": "JavaScript",
-   "created": "2026-12-24"
   },
   {
    "name": "AliSharjeell/BUADive",
    "url": "https://github.com/AliSharjeell/BUADive",
    "description": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
-   "stars": 1100,
+   "stars": 1347,
+   "language": "Rust",
+   "created": "2026-12-25"
+  }
+ ],
+ "ai": [
+  {
+   "name": "context-dot-dev/blood-browser",
+   "url": "https://github.com/context-dot-dev/blood-browser",
+   "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+   "stars": 5664,
+   "language": "JavaScript",
+   "created": "2026-12-25"
+  },
+  {
+   "name": "DeadInternetStudios/wet-pixels",
+   "url": "https://github.com/DeadInternetStudios/wet-pixels",
+   "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+   "stars": 2857,
+   "language": "Python",
+   "created": "2026-12-30"
+  },
+  {
+   "name": "andrew-babo/gflow4ai",
+   "url": "https://github.com/andrew-babo/gflow4ai",
+   "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+   "stars": 2139,
+   "language": "TypeScript",
+   "created": "2026-12-29"
+  },
+  {
+   "name": "AliSharjeell/BUADive",
+   "url": "https://github.com/AliSharjeell/BUADive",
+   "description": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+   "stars": 1347,
    "language": "Rust",
    "created": "2026-12-25"
   },
@@ -120,17 +104,33 @@
    "name": "EddizEge/nobody",
    "url": "https://github.com/EddizEge/nobody",
    "description": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D sc",
-   "stars": 1029,
+   "stars": 1187,
    "language": "TypeScript",
    "created": "2026-12-27"
+  },
+  {
+   "name": "colombo-77/Trapman",
+   "url": "https://github.com/colombo-77/Trapman",
+   "description": "Endless honeypot maze for AI attack agents",
+   "stars": 1004,
+   "language": "JavaScript",
+   "created": "2026-12-28"
   },
   {
    "name": "samyin999/busy-clawd",
    "url": "https://github.com/samyin999/busy-clawd",
    "description": "A small Clawd on Claude Code's message box who acts out what Claude is doing",
-   "stars": 703,
+   "stars": 719,
    "language": "TypeScript",
    "created": "2026-12-25"
+  },
+  {
+   "name": "farrashaykar/not-just-x",
+   "url": "https://github.com/farrashaykar/not-just-x",
+   "description": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required.",
+   "stars": 667,
+   "language": "JavaScript",
+   "created": "2026-12-28"
   }
  ]
 }
